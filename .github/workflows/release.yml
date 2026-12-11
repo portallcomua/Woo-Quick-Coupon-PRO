@@ -39,6 +39,7 @@ jobs:
           target_commitish: main
           name: WooQuick Coupon Pro v${{ steps.meta.outputs.version }}
           overwrite_files: true
+          prerelease: false
           make_latest: true
           generate_release_notes: true
           files: woo-quick-coupon-pro.zip
